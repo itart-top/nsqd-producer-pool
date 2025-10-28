@@ -57,8 +57,8 @@ func NSQProducerFactory(addr string) (producerpool.Producer, error) {
 
 func main() {
 	configs := []producerpool.ProducerConfig{
-		{Addr: "10.0.0.1:4150", Priority: 100},
-		{Addr: "10.0.0.2:4150", Priority: 90},
+		{Addr: "127.0.0.1:4150", Priority: 100},
+		{Addr: "127.0.0.2:4150", Priority: 90},
 	}
 
 	opts := producerpool.Options{
