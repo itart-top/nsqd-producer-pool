@@ -29,8 +29,7 @@
 ### 安装
 
 ```
-# 替换为你的 module 路径
-go get github.com/yourname/nsqd-producer-pool@latest
+go get github.com/itart-top/nsqd-producer-pool@latest
 ```
 
 ### 使用示例
